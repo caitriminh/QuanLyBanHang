@@ -356,6 +356,18 @@
     <Compile Include="Form\ChucNang\Form_ThemHoaHongNhanVien.Designer.cs">
       <DependentUpon>Form_ThemHoaHongNhanVien.cs</DependentUpon>
     </Compile>
+    <Compile Include="Form\DanhMuc\KinhDoanh\Form_HopDong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\DanhMuc\KinhDoanh\Form_HopDong.Designer.cs">
+      <DependentUpon>Form_HopDong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\DanhMuc\KinhDoanh\Form_ThemHopDong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\DanhMuc\KinhDoanh\Form_ThemHopDong.Designer.cs">
+      <DependentUpon>Form_ThemHopDong.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form\DanhMuc\NhanSu\Form_LoaiHopDong.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -1479,6 +1491,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Form\ChucNang\Form_ThemHoaHongNhanVien.resx">
       <DependentUpon>Form_ThemHoaHongNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\DanhMuc\KinhDoanh\Form_HopDong.resx">
+      <DependentUpon>Form_HopDong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\DanhMuc\KinhDoanh\Form_ThemHopDong.resx">
+      <DependentUpon>Form_ThemHopDong.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form\DanhMuc\NhanSu\Form_LoaiHopDong.resx">
       <DependentUpon>Form_LoaiHopDong.cs</DependentUpon>
